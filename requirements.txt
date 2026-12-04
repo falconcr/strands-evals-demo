@@ -1,0 +1,4 @@
+strands-agents-evals>=1.13
+strands-agents
+# Solo si usás Gemini (AI Studio) o un LLM gateway compatible con OpenAI:
+# pip install "strands-agents[gemini]"   o   pip install "strands-agents[openai]"
